@@ -7,7 +7,7 @@ This is just a first idea. The Forum_Calmer might also be a plugin on its own.
 A very simplistic approach might be checking new posts for aggressive speech and not allowing posts if a certain threshold is surpassed. The plugin then might propose a less aggressive text and remind the user of the forum rules. It even might remind the poster of some general principles of discussion like: 
 * "Using insults to the opponent is not an argument." or 
 * "Instead of insulting others, you could look within yourself where this aggression has its roots. Quite often you will encounter a fear. Recognizing this and giving voice to it will deepen your discussion rather than escalate it." 
-* "We would like to remind you that you are actively contributing to the division of society when you let your anger run free in such forums."
+* "We would like to remind you that you are actively contributing to the division of society when you let your anger run free in such forums. Since we are committed to not supporting such divisive tendencies but to actively working for social cohesion, we do not allow such postings in our forum."
 
 It could also remind the poster of techniques from nonviolent speech like: 
 * "First try to repeat your opponent's arguments in your own words and make him feel like you have understood his concerns and fears." or 
